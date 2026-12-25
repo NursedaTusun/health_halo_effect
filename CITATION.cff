@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Protein-claim survey: Analysis, tables and figures"
+authors:
+  - family-names: "Tusun"
+    given-names: "Nurseda"
+repository-code: "https://github.com/NursedaTusun/health_halo_effect.git"
+license: MIT
+version: "1.0"
+date-released: "2026-12-25"

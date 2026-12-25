@@ -144,6 +144,13 @@ protein-claim-survey/
 └── README.md
 ```
 
+## Citation
+
+If you use this code, please cite it. On GitHub, use the **Cite this repository** button
+(it reads `CITATION.cff`), or cite it as:
+
+> Tusun, N. (2026). *Protein-claim survey: Analysis, tables and figures* (Version 1.0) [Computer software]. https://github.com/NursedaTusun/health_halo_effect.git
+
 ## Notes
 
 - Results describe associations in a convenience sample. They should not be generalised to a wider population.
