@@ -1,0 +1,21 @@
+# Survey data: never commit respondent-level data
+data/
+*.xlsx
+*.xls
+*.csv
+
+# Generated files
+outputs/
+ciktilar/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.spyproject/
