@@ -8,8 +8,8 @@ The repository has two parts that give the same numbers:
 
 | File | Purpose |
 |---|---|
-| `analysis.py` | The analysis itself, written step by step in the order it was done (data coding, reliability, group tests, correlations, chi-square and permutation tests, multiple-testing correction). Run it cell by cell in Spyder (`#%%` cells) or top to bottom. Comments, printed labels and variable names are in English. The survey answers in the data file stay in Turkish, exactly as exported, and the code matches them. |
-| `survey_report.py` | A helper that rebuilds the same results as 7 APA-style tables and 5 figures in one Word file, with one command. |
+| `analysis.py` | The analysis itself, written step by step in the order it was done (data coding, reliability, group tests, correlations, chi-square and permutation tests, multiple-testing correction). Run it cell by cell in Spyder (`#%%` cells) or top to bottom.   |
+| `survey_report.py` | A helper that rebuilds the same results as 7 APA-style tables and 5 figures in one Word file with one command. |
 
 Both files read the survey file data/gastdata.xlsx
 
@@ -57,7 +57,7 @@ Spyder working directory should be project folder.
 
 Put your data file in `data/` (this folder is git-ignored).
 
-`analysis.py` reads `data/gastdata.xlsx` (columns `ID`, `q1`...`q20`; the answers stay in Turkish) and writes `data/gastdata_clean.xlsx` at the end.
+`analysis.py` reads `data/gastdata.xlsx` (columns `ID`, `q1`...`q20`) and writes `data/gastdata_clean.xlsx` at the end.
 
 **Step-by-step analysis** (Spyder, or `python analysis.py` from the project folder):
 
@@ -97,7 +97,7 @@ One row per respondent (consent already checked, non-consenting rows removed), w
 |---|---|---|
 | `ID` | respondent number (optional) | any |
 | `q1` | age band | `18-24`, `25-34`, `35-44`, `45-54`, `54+` |
-| `q2` | gender | Turkish answer text (`Kadın`, `Erkek`, `Belirtmek istemiyorum`) |
+| `q2` | gender | `Kadın`, `Erkek`, `Belirtmek istemiyorum` |
 | `q3` | regular exercise | `Hayır, düzenli yapmıyorum`, `Evet, haftada 1-2 gün`, `Evet, haftada 3 gün ve üzeri` |
 | `q4` | main purchase driver | `Lezzet / Önceki deneyim`, `Fiyat / İndirim`, `Marka bilinirliği`, `Ön yüzdeki beslenme iddiaları ...`, `Arka yüzdeki besin değerleri tablosu ...` |
 | `q5` - `q18` | frequency, attitude items and health rating | numbers 1-5 |
@@ -121,8 +121,8 @@ If a required column is missing, the script stops with a message that names it.
 
 ## Privacy
 
-Do not commit respondent-level data, even if it is anonymous. `.gitignore` already excludes
-`data/`, spreadsheets, CSV files and the generated `outputs/` folder.
+The survey data is not part of this repository. Do not upload it, even without names.
+The folders `data/` and `outputs/` and all spreadsheet and CSV files are listed in `.gitignore`.
 
 ## Tests
 
